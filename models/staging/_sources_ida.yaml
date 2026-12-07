@@ -3,7 +3,19 @@ sources:
     database: inzynieria-danych-szpital
     schema: raw_data
     tables:
+      - name: komorki
+        identifier: komorki
+      - name: personel_medyczny
+        identifier: personel_medyczny
       - name: pacjenci
         identifier: pacjenci
       - name: pobyty
         identifier: pobyty
+      - name: zabiegi
+        identifier: zabiegi
+      - name: leki
+        identifier: leki
+      - name: leki_na_pobyt
+        identifier: leki_na_pobyt
+      - name: zabiegi_na_pobyt
+        identifier: zabiegi_na_pobyt
